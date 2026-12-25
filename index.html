@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snake Game</title>
+<style>body{background:#111827;color:#fff;text-align:center;font-family:sans-serif}canvas{background:#000;border:2px solid #22c55e}button{font-size:24px;margin:4px;padding:10px 18px}</style></head>
+<body><h1>Snake Game</h1><p>Score: <span id="s">0</span></p>
+<canvas id="c" width="320" height="320"></canvas><br>
+<button onclick="d(0,-1)">⬆</button><br>
+<button onclick="d(-1,0)">⬅</button><button onclick="d(0,1)">⬇</button><button onclick="d(1,0)">➡</button>
+<script>
+let x=10,y=10,dx=1,dy=0,snake=[],len=5,fx=15,fy=15,score=0;
+let ctx=document.getElementById('c').getContext('2d');
+function d(a,b){if(dx!=-a||dy!=-b){dx=a;dy=b}}
+document.onkeydown=e=>{if(e.key=='ArrowUp')d(0,-1);if(e.key=='ArrowDown')d(0,1);if(e.key=='ArrowLeft')d(-1,0);if(e.key=='ArrowRight')d(1,0)};
+setInterval(()=>{
+x+=dx;y+=dy;
+if(x<0||y<0||x>19||y>19||snake.some(p=>p.x==x&&p.y==y)){alert('Game Over! Score '+score);location.reload()}
+snake.push({x,y});while(snake.length>len)snake.shift();
+if(x==fx&&y==fy){len++;score+=10;document.getElementById('s').textContent=score;fx=Math.floor(Math.random()*20);fy=Math.floor(Math.random()*20)}
+ctx.fillStyle='#000';ctx.fillRect(0,0,320,320);
+ctx.fillStyle='red';ctx.fillRect(fx*16,fy*16,15,15);
+ctx.fillStyle='#22c55e';snake.forEach(p=>ctx.fillRect(p.x*16,p.y*16,15,15));
+},150);
+</script></body></html>
