@@ -1,4 +1,6 @@
 # Snake Game
+
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/snake-game/)
 Classic Snake game built with HTML, CSS and JavaScript.
 
 ## Play
