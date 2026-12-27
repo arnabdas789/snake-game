@@ -1,12 +1,25 @@
-# Snake Game
+<div align="center">
 
-🚀 **Live Demo:** https://arnabdas789.github.io/snake-game/
+# ⚡ Snake Game
+### 🐍 Classic arcade Snake game with progressive speed levels & high-score tracking
 
-![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/snake-game/)
-Classic Snake game built with HTML, CSS and JavaScript.
+<p>
+  <a href="https://arnabdas789.github.io/snake-game/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-## Play
-https://arnabdas789.github.io/snake-game/
+</div>
 
-## Controls
-Arrow keys on keyboard, or on-screen buttons on mobile.
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/snake-game/](https://arnabdas789.github.io/snake-game/)
+- **Source Code:** [https://github.com/arnabdas789/snake-game](https://github.com/arnabdas789/snake-game)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
